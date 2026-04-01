@@ -1,0 +1,3 @@
+variable "dbname" {
+  type = string
+}
